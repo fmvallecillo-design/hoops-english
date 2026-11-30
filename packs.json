@@ -1,0 +1,812 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "2026-11-18",
+   "date": "2026-11-18",
+   "players": [],
+   "chunks": [
+    {
+     "id": "start",
+     "en": "start",
+     "past": "started",
+     "es": "empezar; salir de titular",
+     "t": "v",
+     "court": false,
+     "tr": "pasado",
+     "tip": "En baloncesto, start = salir en el quinteto inicial. A starter es un titular.",
+     "ex": "Mara {started} next to Isaiah Hartenstein.",
+     "exEs": "Mara fue titular junto a Isaiah Hartenstein.",
+     "d": [
+      "grabbed",
+      "scored",
+      "blocked"
+     ],
+     "ev": "School {starts} at nine.",
+     "evEs": "El cole empieza a las nueve."
+    },
+    {
+     "id": "getbetter",
+     "en": "get better",
+     "past": "got better",
+     "es": "mejorar",
+     "t": "exp",
+     "court": false,
+     "tr": "hablar",
+     "ex": "Mara {is getting better} every week.",
+     "exEs": "Mara mejora cada semana.",
+     "d": [
+      "is getting lost",
+      "is getting hurt",
+      "is getting wet"
+     ],
+     "ev": "My English {is getting better}!",
+     "evEs": "¡Mi inglés está mejorando!"
+    },
+    {
+     "id": "cometoanend",
+     "en": "come to an end",
+     "past": "came to an end",
+     "es": "acabarse, llegar a su fin",
+     "t": "exp",
+     "court": false,
+     "tr": "hablar",
+     "ex": "The Spurs' streak {came to an end} in San Antonio.",
+     "exEs": "La racha de los Spurs se acabó en San Antonio.",
+     "d": [
+      "came back",
+      "grew up",
+      "gave up"
+     ],
+     "ev": "The holidays {came to an end}.",
+     "evEs": "Las vacaciones se acabaron."
+    },
+    {
+     "id": "streak",
+     "en": "streak",
+     "es": "racha",
+     "t": "st",
+     "court": true,
+     "tr": "stats",
+     "tip": "A winning streak = una racha de victorias. A losing streak = una racha de derrotas.",
+     "ex": "The Spurs had a 12-game winning {streak}.",
+     "exEs": "Los Spurs tuvieron una racha de 12 victorias.",
+     "d": [
+      "rookie",
+      "title",
+      "injury"
+     ]
+    },
+    {
+     "id": "intheend",
+     "en": "in the end",
+     "es": "al final",
+     "t": "exp",
+     "court": false,
+     "tr": "falsos",
+     "tip": "«Al final» se dice in the end o finally. Ojo: eventually también significa «al final», no «eventualmente».",
+     "ex": "{In the end}, the Lakers won in overtime.",
+     "exEs": "Al final, los Lakers ganaron en la prórroga.",
+     "d": [
+      "In a row",
+      "At least",
+      "On fire"
+     ],
+     "ev": "{In the end}, we won the game.",
+     "evEs": "Al final, ganamos el partido."
+    }
+   ],
+   "readings": [
+    {
+     "id": "mara-2026-11-18",
+     "kind": "recap",
+     "date": "2026-11-18",
+     "players": [
+      "mara"
+     ],
+     "title": "Mara steps up",
+     "kicker": "Oklahoma City Thunder · #15",
+     "box": [
+      [
+       "PTS",
+       "16"
+      ],
+      [
+       "REB",
+       "13"
+      ],
+      [
+       "OREB",
+       "8"
+      ],
+      [
+       "FG",
+       "8-11"
+      ]
+     ],
+     "boxNote": "Aday Mara contra Sacramento, su mejor partido de la semana",
+     "predict": {
+      "q": "Antes de leer: contra Sacramento, Mara cogió 13 rebotes. ¿Cuántos crees que fueron en ataque?",
+      "o": [
+       "2",
+       "5",
+       "8",
+       "11"
+      ],
+      "a": 2
+     },
+     "rookie": [
+      "Chet Holmgren is one of the best players on the Oklahoma City Thunder, but he is injured. So who is playing more minutes now? Aday Mara, the [[rookie|rookie]] from Zaragoza!",
+      "Mara has [[start|started]] [[atleast|at least]] four games next to Isaiah Hartenstein, so the Thunder play with two very tall centers. Against the Sacramento Kings, he [[score|scored]] 16 points and he [[grab|grabbed]] 13 rebounds. Eight of them were offensive rebounds! He [[make|made]] 8 of his 11 shots, too.",
+      "In his last four games, he had two double-doubles. {{On average|De media}}, he has 9.1 points, 6.5 rebounds and 1.7 blocks [[pergame|per game]]. Mara [[getbetter|is getting better]] every week. Do you remember his first NBA game? He blocked a dunk by Victor Wembanyama!"
+     ],
+     "pro": [
+      "With Chet Holmgren {{sidelined|de baja}}, Aday Mara is {{soaking up|quedándose con}} the center minutes in Oklahoma City. Over his last four games, the No. 12 pick averaged 11.8 points and eight rebounds in about 26 minutes, with two double-doubles, and the Thunder have started him next to Isaiah Hartenstein to put two 7-footers on the floor.",
+      "His best game of the week came against Sacramento: 16 points on {{8-for-11 shooting|8 de 11 en tiros}}, 13 rebounds, eight of them on the offensive {{glass|tablero}}, and three assists. The Kia Rookie Ladder now ranks him seventh among this year's rookies and {{highlights|destaca}} his passing in the Thunder's creative offense."
+     ],
+     "questions": [
+      {
+       "q": "Why is Mara playing more minutes?",
+       "qes": "¿Por qué juega Mara más minutos?",
+       "o": [
+        "Chet Holmgren is injured",
+        "SGA is on holiday",
+        "Mara changed teams",
+        "The Thunder have no coach"
+       ],
+       "a": 0,
+       "ev": "Chet Holmgren is one of the best players on the Oklahoma City Thunder, but he is injured."
+      },
+      {
+       "q": "How many rebounds did Mara grab against Sacramento?",
+       "qes": "¿Cuántos rebotes cogió Mara contra Sacramento?",
+       "o": [
+        "16",
+        "13",
+        "8",
+        "11"
+       ],
+       "a": 1,
+       "ev": "Against the Sacramento Kings, he scored 16 points and he grabbed 13 rebounds."
+      },
+      {
+       "q": "What did Mara do in his first NBA game?",
+       "qes": "¿Qué hizo Mara en su primer partido de la NBA?",
+       "o": [
+        "He scored 50 points",
+        "He missed the game",
+        "He blocked a dunk by Wembanyama",
+        "He hit ten three-pointers"
+       ],
+       "a": 2,
+       "ev": "He blocked a dunk by Victor Wembanyama!"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Kia Rookie Ladder: Yaxel Lendeborg holds top spot as Cameron Boozer climbs to No. 2",
+       "url": "https://www.nba.com/news/kia-rookie-ladder-november-18-2026"
+      },
+      {
+       "title": "NBA Fantasy: Week 5 fantasy rookie power rankings",
+       "url": "https://www.nba.com/news/nba-fantasy-week-5-fantasy-rookie-power-rankings"
+      }
+     ]
+    },
+    {
+     "id": "wemby-2026-11-17",
+     "kind": "recap",
+     "date": "2026-11-17",
+     "players": [
+      "wemby"
+     ],
+     "title": "The streak is over",
+     "kicker": "Pistons 105 · Spurs 93",
+     "box": [
+      [
+       "STREAK",
+       "12"
+      ],
+      [
+       "DAYS",
+       "25"
+      ],
+      [
+       "REC",
+       "12-3"
+      ],
+      [
+       "FINAL",
+       "105-93"
+      ]
+     ],
+     "boxNote": "La racha de los Spurs y el partido contra Detroit en San Antonio",
+     "predict": {
+      "q": "Antes de leer: ¿cuántos partidos seguidos ganaron los Spurs antes de perder?",
+      "o": [
+       "6",
+       "9",
+       "12",
+       "15"
+      ],
+      "a": 2
+     },
+     "rookie": [
+      "The San Antonio Spurs were [[onfire|on fire]]. They won 12 games [[inarow|in a row]], their longest winning [[streak|streak]] in 11 years. For 25 days, they didn't lose a single game!",
+      "Victor Wembanyama was great on offense and on defense. A young guard, Dylan Harper, helped a lot too. He is averaging 18.3 points [[pergame|per game]], the second most on the team.",
+      "But every streak [[cometoanend|comes to an end]]. On November 17, the Detroit Pistons [[beat|beat]] the Spurs 105-93 in San Antonio. Cade Cunningham scored 27 points, and Ausar Thompson had 12 assists and 5 steals. Now the Spurs are 12-3. [[ithink|I think]] they will [[bounceback|bounce back]] soon. [[whatabout|What about]] you?"
+     ],
+     "pro": [
+      "San Antonio's 12-game {{heater|racha caliente}} is over. The Spurs hadn't lost in 25 days, winning by an average of 16.3 points while ranking second in the league in both offensive and defensive rating during the run. Victor Wembanyama {{anchored|sostuvo}} it all, and Dylan Harper's move into the starting lineup gave them a second scorer at 18.3 points a night.",
+      "Detroit finally cooled them off on Tuesday, 105-93. Cade Cunningham led the way with 27 points, while Ausar Thompson {{stuffed the stat sheet|llenó la hoja de estadísticas}} with 14 points, nine rebounds, 12 assists and five steals. The loss drops San Antonio to 12-3, still one of the best records in the NBA."
+     ],
+     "questions": [
+      {
+       "q": "How many games in a row did the Spurs win?",
+       "qes": "¿Cuántos partidos seguidos ganaron los Spurs?",
+       "o": [
+        "12",
+        "25",
+        "16",
+        "3"
+       ],
+       "a": 0,
+       "ev": "They won 12 games in a row, their longest winning streak in 11 years."
+      },
+      {
+       "q": "Who beat the Spurs?",
+       "qes": "¿Quién ganó a los Spurs?",
+       "o": [
+        "The Lakers",
+        "The Pistons",
+        "The Thunder",
+        "The Celtics"
+       ],
+       "a": 1,
+       "ev": "On November 17, the Detroit Pistons beat the Spurs 105-93 in San Antonio."
+      },
+      {
+       "q": "What is the Spurs' record now?",
+       "qes": "¿Qué balance tienen ahora los Spurs?",
+       "o": [
+        "3-12",
+        "105-93",
+        "25-0",
+        "12-3"
+       ],
+       "a": 3,
+       "ev": "Now the Spurs are 12-3."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Starting 5: Heat and Magic prevail, NBC Coast 2 Coast Tuesday on deck",
+       "url": "https://www.nba.com/news/starting-5-november-17-2026"
+      },
+      {
+       "title": "Vídeo: Game Recap, Pistons 105, Spurs 93 (Nov. 17)",
+       "url": "https://www.nba.com/watch/video/game-recap-pistons-105-spurs-93-nov-17"
+      }
+     ]
+    },
+    {
+     "id": "luka-2026-11-17",
+     "kind": "recap",
+     "date": "2026-11-17",
+     "players": [
+      "luka"
+     ],
+     "title": "Nine wins in a row",
+     "kicker": "Lakers 118 · Hornets 114 (OT)",
+     "box": [
+      [
+       "PTS",
+       "36"
+      ],
+      [
+       "REB",
+       "7"
+      ],
+      [
+       "AST",
+       "7"
+      ],
+      [
+       "3PM",
+       "5"
+      ]
+     ],
+     "boxNote": "Luka Dončić contra Charlotte",
+     "predict": {
+      "q": "Antes de leer: los Lakers ganaron en la prórroga. ¿Cuántos puntos crees que metió Luka?",
+      "o": [
+       "16",
+       "26",
+       "36",
+       "46"
+      ],
+      "a": 2
+     },
+     "rookie": [
+      "The Los Angeles Lakers played the Charlotte Hornets on November 17. It was a very close game, and it went to {{overtime|la prórroga}}. [[intheend|In the end]], the Lakers won 118-114.",
+      "Luka Dončić [[score|scored]] 36 points. He also had 7 rebounds and 7 assists, and he [[make|made]] 5 three-pointers. It wasn't easy: he [[miss|missed]] a lot of shots, [[but|but]] he [[keepgoing|kept shooting]].",
+      "It was the Lakers' ninth win [[inarow|in a row]]. [[rightnow|Right now]], their [[record|record]] is 13-2. Before this season, the Lakers won 12 of their first 14 games only four times since 2000. Three of those seasons ended with an NBA title!"
+     ],
+     "pro": [
+      "The Lakers had to work for win No. 9. Charlotte pushed them to overtime before L.A. {{escaped|ganó por poco}}, 118-114, with Luka Dončić {{grinding out|sacando a base de esfuerzo}} 36 points, seven rebounds and seven assists. It wasn't his cleanest night, 13-for-34 from the field, but he hit five threes and kept attacking with Austin Reaves out with a heel bruise.",
+      "The streak lifts the Lakers to 13-2. They lead the league in scoring at 122.8 points per game and in steals at 11.0. Through 14 games, the only other team since 1980 to average 120 points with that many steals and blocks was the 1982-83 ‘Showtime’ Lakers."
+     ],
+     "questions": [
+      {
+       "q": "Who won the game?",
+       "qes": "¿Quién ganó el partido?",
+       "o": [
+        "The Hornets",
+        "The Lakers",
+        "Nobody, it was a tie",
+        "The Spurs"
+       ],
+       "a": 1,
+       "ev": "In the end, the Lakers won 118-114."
+      },
+      {
+       "q": "How many points did Luka score?",
+       "qes": "¿Cuántos puntos anotó Luka?",
+       "o": [
+        "7",
+        "13",
+        "36",
+        "118"
+       ],
+       "a": 2,
+       "ev": "Luka Dončić scored 36 points."
+      },
+      {
+       "q": "How many games in a row have the Lakers won?",
+       "qes": "¿Cuántos partidos seguidos llevan ganados los Lakers?",
+       "o": [
+        "Nine",
+        "Two",
+        "Thirteen",
+        "Fifteen"
+       ],
+       "a": 0,
+       "ev": "It was the Lakers' ninth win in a row."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Charlotte Hornets vs Los Angeles Lakers, Nov 17, 2026: Game Details",
+       "url": "https://www.nba.com/lakers/game/0022600256-hornets-vs-lakers-los-angeles-ca-11-17-2026"
+      },
+      {
+       "title": "Starting 5: Heat and Magic prevail, NBC Coast 2 Coast Tuesday on deck",
+       "url": "https://www.nba.com/news/starting-5-november-17-2026"
+      }
+     ]
+    }
+   ],
+   "stats": {
+    "asOf": "2026-11-18",
+    "p": {
+     "mara": {
+      "ppg": 9.1,
+      "rpg": 6.5,
+      "apg": 1.4,
+      "bpg": 1.7
+     },
+     "hugo": {
+      "ppg": 3.7,
+      "rpg": 2.3,
+      "apg": 0.6
+     }
+    }
+   }
+  },
+  {
+   "id": "2026-11-29",
+   "date": "2026-11-29",
+   "players": [],
+   "chunks": [
+    {
+     "id": "fallbehind",
+     "en": "fall behind",
+     "past": "fell behind",
+     "es": "quedarse atrás, ir perdiendo",
+     "t": "pv",
+     "court": false,
+     "tr": "phrasal",
+     "tip": "Fall behind = quedarse atrás en el marcador… o en clase. Lo contrario es catch up = alcanzar.",
+     "ex": "The Spurs {fell behind} by 20 points.",
+     "exEs": "Los Spurs llegaron a perder de 20 puntos.",
+     "d": [
+      "grew up",
+      "sat down",
+      "picked up"
+     ],
+     "ev": "I was sick and {fell behind} at school.",
+     "evEs": "Estuve malo y me quedé atrás en el cole."
+    },
+    {
+     "id": "moveon",
+     "en": "move on",
+     "past": "moved on",
+     "es": "pasar (a la siguiente ronda o a otra cosa)",
+     "t": "pv",
+     "court": false,
+     "tr": "phrasal",
+     "tip": "Move on = pasar de ronda en un torneo. En clase: Let's move on = pasemos a otra cosa.",
+     "ex": "The Spurs {moved on} to the knockout rounds.",
+     "exEs": "Los Spurs pasaron a las eliminatorias.",
+     "d": [
+      "grew up",
+      "sat out",
+      "gave up"
+     ],
+     "ev": "Let's {move on} to the next question.",
+     "evEs": "Pasemos a la siguiente pregunta."
+    },
+    {
+     "id": "tie",
+     "en": "tie",
+     "past": "tied",
+     "es": "empatar; atar",
+     "t": "v",
+     "court": false,
+     "tr": "pasado",
+     "tip": "Tie the game = empatar el partido. Y también es atar: tie your shoes = átate los cordones.",
+     "ex": "Giddey {tied} the game with 2.1 seconds left.",
+     "exEs": "Giddey empató el partido a falta de 2,1 segundos.",
+     "d": [
+      "grabbed",
+      "grew",
+      "slept"
+     ],
+     "ev": "{Tie} your shoes, please.",
+     "evEs": "Átate los cordones, por favor."
+    },
+    {
+     "id": "together",
+     "en": "together",
+     "es": "juntos; entre los dos",
+     "t": "adv",
+     "court": false,
+     "tr": "hablar",
+     "tip": "Together = juntos. Scored 82 points together = anotaron 82 puntos entre los dos.",
+     "ex": "Jokić and Murray scored 82 points {together}.",
+     "exEs": "Jokić y Murray anotaron 82 puntos entre los dos.",
+     "d": [
+      "loudly",
+      "slowly",
+      "never"
+     ],
+     "ev": "We always walk to school {together}.",
+     "evEs": "Siempre vamos juntos andando al cole."
+    },
+    {
+     "id": "didyousee",
+     "en": "Did you see…?",
+     "es": "¿Viste…? ¿Has visto…?",
+     "t": "exp",
+     "court": false,
+     "tr": "hablar",
+     "tip": "Para empezar a charlar de un partido: Did you see the game? Para contestar: Yes, I did! o No, I didn't.",
+     "ex": "{Did you see} Murray's 45 points?",
+     "exEs": "¿Viste los 45 puntos de Murray?",
+     "d": [
+      "Did you score",
+      "Did you win",
+      "Did you grab"
+     ],
+     "ev": "{Did you see} the game last night?",
+     "evEs": "¿Viste el partido anoche?"
+    }
+   ],
+   "readings": [
+    {
+     "id": "wemby-2026-11-27",
+     "kind": "recap",
+     "date": "2026-11-27",
+     "players": [
+      "wemby",
+      "luka"
+     ],
+     "title": "Spurs come back from 20 down",
+     "kicker": "Spurs 99 · Lakers 96",
+     "box": [
+      [
+       "FINAL",
+       "99-96"
+      ],
+      [
+       "DOWN BY",
+       "20"
+      ],
+      [
+       "WEMBY REB",
+       "16"
+      ],
+      [
+       "LUKA PTS",
+       "31"
+      ]
+     ],
+     "boxNote": "Spurs contra Lakers en San Antonio; DOWN BY = mayor desventaja de los Spurs",
+     "predict": {
+      "q": "Antes de leer: los Spurs llegaron a perder de 20 puntos. ¿Quién crees que ganó?",
+      "o": [
+       "Los Lakers, por 20",
+       "Los Spurs, por 3",
+       "Empataron",
+       "Los Lakers, por 3"
+      ],
+      "a": 1
+     },
+     "rookie": [
+      "On November 27, the Los Angeles Lakers played the San Antonio Spurs in San Antonio. It was an NBA Cup game between the two best teams in the West.",
+      "In the first half, the Lakers were much better. Luka Dončić [[score|scored]] 31 points, [[but|but]] he [[make|made]] [[only|only]] one of his 13 three-point shots. At one point, the Spurs [[fallbehind|fell behind]] by 20 points!",
+      "[[however|However]], they never [[giveup|gave up]]. Victor Wembanyama [[grab|grabbed]] 16 rebounds and scored 25 points. Near the end of the third quarter, a three-pointer by Keldon Johnson [[tie|tied]] the game 68-68. [[intheend|In the end]], the Spurs won 99-96, [[so|so]] they [[moveon|moved on]] to the next round. [[didyousee|Did you see]] the game?"
+     ],
+     "pro": [
+      "San Antonio {{punched its ticket|consiguió su billete}} to the Emirates NBA Cup Knockout Rounds the hard way. The Lakers led 52-34 late in the second quarter and were up by as many as 20, but the Spurs {{chipped away|fueron recortando}}, and a Keldon Johnson three just before the end of the third {{knotted it|lo igualó}} at 68.",
+      "Stephon Castle {{iced it|lo sentenció}} with a three that made it 96-90 with 43 seconds left and finished with 26 points and nine assists. Wembanyama added 25 points and 16 rebounds. Dončić scored 31 for L.A. but went 1-for-13 {{from deep|desde la línea de tres}}. The Spurs, now 16-4, visit Dallas in the quarterfinals on December 4."
+     ],
+     "questions": [
+      {
+       "q": "How many points were the Spurs behind at one point?",
+       "qes": "¿Por cuántos puntos llegaron a perder los Spurs?",
+       "o": [
+        "3",
+        "20",
+        "31",
+        "68"
+       ],
+       "a": 1,
+       "ev": "At one point, the Spurs fell behind by 20 points!"
+      },
+      {
+       "q": "How many rebounds did Wembanyama grab?",
+       "qes": "¿Cuántos rebotes cogió Wembanyama?",
+       "o": [
+        "25",
+        "13",
+        "16",
+        "31"
+       ],
+       "a": 2,
+       "ev": "Victor Wembanyama grabbed 16 rebounds and scored 25 points."
+      },
+      {
+       "q": "What happened to the Spurs after the game?",
+       "qes": "¿Qué les pasó a los Spurs después del partido?",
+       "o": [
+        "They lost the next game",
+        "They played overtime",
+        "They went home for the season",
+        "They moved on to the next round"
+       ],
+       "a": 3,
+       "ev": "In the end, the Spurs won 99-96, so they moved on to the next round."
+      }
+     ],
+     "sources": [
+      {
+       "title": "NBA Cup Nov. 27: Recap, Final Group Games & Brackets",
+       "url": "https://www.nba.com/news/emirates-nba-cup-live-updates-november-27"
+      },
+      {
+       "title": "Inside The Game: Blueprint · Lakers vs Spurs, Nov 27, 2026",
+       "url": "https://www.nba.com/inside-the-game/blueprint/0022600071"
+      }
+     ]
+    },
+    {
+     "id": "mara-2026-11-25",
+     "kind": "recap",
+     "date": "2026-11-25",
+     "players": [
+      "mara"
+     ],
+     "title": "Mara climbs to No. 5",
+     "kicker": "Thunder 126 · Pelicans 120",
+     "box": [
+      [
+       "PTS",
+       "22"
+      ],
+      [
+       "REB",
+       "16"
+      ],
+      [
+       "FG",
+       "11-15"
+      ],
+      [
+       "LADDER",
+       "No. 5"
+      ]
+     ],
+     "boxNote": "Aday Mara contra New Orleans y su puesto en el Kia Rookie Ladder",
+     "predict": {
+      "q": "Antes de leer: contra New Orleans, Mara cogió 16 rebotes. ¿Cuántos puntos crees que anotó?",
+      "o": [
+       "22",
+       "6",
+       "12",
+       "32"
+      ],
+      "a": 0
+     },
+     "rookie": [
+      "Every week, the NBA website makes a list of the best [[rookie|rookies]]. It is called the Rookie Ladder. This week, Aday Mara, from Zaragoza, went up from number 7 to number 5.",
+      "His best game was on November 20, against the New Orleans Pelicans. Mara [[score|scored]] 22 points and [[grab|grabbed]] 16 rebounds, seven of them offensive. He [[make|made]] 11 of his 15 shots! The Pelicans were winning after three quarters, [[but|but]] the Thunder [[comeback|came back]] and [[win|won]] 126-120.",
+      "That week, he also had eight assists in one game, his best ever. [[however|However]], he got a {{bruise|moratón}} on his right {{shin|espinilla}}, [[so|so]] he [[miss|missed]] two games. This season, he has 10 points, 7.1 rebounds and 1.7 blocks [[pergame|per game]]."
+     ],
+     "pro": [
+      "Aday Mara keeps climbing. The No. 12 pick moved up two spots to fifth in this week's Kia Rookie Ladder, {{powered by|impulsado por}} a 22-point, 16-rebound game against New Orleans. He shot 11-for-15 and grabbed seven offensive boards as Oklahoma City {{rallied|remontó}} from six down after three quarters to win 126-120 in NBA Cup group play.",
+      "The 21-year-old also {{dished out|repartió}} a career-high eight assists during the week before a bruised right shin kept him out of two games. He is averaging 10 points, 7.1 rebounds, 1.9 assists and 1.7 blocks while shooting 64.9 percent from the field."
+     ],
+     "questions": [
+      {
+       "q": "What number is Mara on the Rookie Ladder now?",
+       "qes": "¿En qué puesto está ahora Mara en el Rookie Ladder?",
+       "o": [
+        "Number 7",
+        "Number 1",
+        "Number 12",
+        "Number 5"
+       ],
+       "a": 3,
+       "ev": "This week, Aday Mara, from Zaragoza, went up from number 7 to number 5."
+      },
+      {
+       "q": "How many shots did Mara make against New Orleans?",
+       "qes": "¿Cuántos tiros metió Mara contra New Orleans?",
+       "o": [
+        "15",
+        "11",
+        "22",
+        "16"
+       ],
+       "a": 1,
+       "ev": "He made 11 of his 15 shots!"
+      },
+      {
+       "q": "Why did Mara miss two games?",
+       "qes": "¿Por qué se perdió Mara dos partidos?",
+       "o": [
+        "He got a bruise on his shin",
+        "He was on holiday",
+        "He changed teams",
+        "He had a cold"
+       ],
+       "a": 0,
+       "ev": "However, he got a bruise on his right shin, so he missed two games."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Kia Rookie Ladder: Darius Acuff Jr. rises to No. 1 spot",
+       "url": "https://www.nba.com/news/kia-rookie-ladder-november-25-2026"
+      },
+      {
+       "title": "Thunder 126, Pelicans 120",
+       "url": "https://www.nba.com/pelicans/news/thunder-126-pelicans-120-nba-cup-group-stage-postgame-wrap"
+      }
+     ]
+    },
+    {
+     "id": "jokic-2026-11-22",
+     "kind": "record",
+     "date": "2026-11-22",
+     "players": [
+      "jokic"
+     ],
+     "title": "Jokić and Murray make history",
+     "kicker": "Nuggets 151 · Bulls 145 (OT)",
+     "box": [
+      [
+       "PTS",
+       "37"
+      ],
+      [
+       "REB",
+       "18"
+      ],
+      [
+       "AST",
+       "11"
+      ],
+      [
+       "MURRAY PTS",
+       "45"
+      ]
+     ],
+     "boxNote": "Nikola Jokić en Chicago, y los puntos de su compañero Jamal Murray",
+     "predict": {
+      "q": "Antes de leer: ¿cuántos puntos crees que anotaron Jokić y Murray entre los dos?",
+      "o": [
+       "42",
+       "62",
+       "82",
+       "102"
+      ],
+      "a": 2
+     },
+     "rookie": [
+      "On November 22, the Denver Nuggets played the Chicago Bulls in Chicago. It was a crazy game with 296 points in total! With 2.1 seconds left, Josh Giddey of the Bulls [[tie|tied]] the game, so they played {{overtime|la prórroga}}.",
+      "In overtime, the Nuggets were better and [[win|won]] 151-145. Jamal Murray [[score|scored]] 45 points, his most this season. Nikola Jokić had 37 points, 18 rebounds and 11 assists. That's a [[tripledouble|triple-double]], number 202 of his career!",
+      "[[together|Together]], they scored 82 points. It was the eighth time that Murray scored 40 or more in a game with a Jokić triple-double. That's a [[record|record]] for two teammates. Before, the record was seven. [[ithink|I think]] they are a great team. [[whatabout|What about]] you?"
+     ],
+     "pro": [
+      "Denver needed an extra five minutes in Chicago, and its two stars {{delivered|cumplieron}}. Jamal Murray {{poured in|anotó}} a season-high 45 points, eight of them in overtime, while Nikola Jokić {{piled up|acumuló}} 37 points, 18 rebounds and 11 assists for the 202nd triple-double of his career.",
+      "It was the eighth game in which Murray scored 40 or more while Jokić posted a triple-double, the most by any {{duo|pareja}} in NBA history, one more than Wilt Chamberlain's pairings with Guy Rodgers and Tom Gola. Denver won its third straight, and Jokić is now seven {{shy of|a falta de}} Russell Westbrook's record of 209."
+     ],
+     "questions": [
+      {
+       "q": "Who won the game?",
+       "qes": "¿Quién ganó el partido?",
+       "o": [
+        "The Bulls",
+        "Nobody, it was a tie",
+        "The Nuggets",
+        "The Lakers"
+       ],
+       "a": 2,
+       "ev": "In overtime, the Nuggets were better and won 151-145."
+      },
+      {
+       "q": "How many points did Murray score?",
+       "qes": "¿Cuántos puntos anotó Murray?",
+       "o": [
+        "45",
+        "37",
+        "18",
+        "82"
+       ],
+       "a": 0,
+       "ev": "Jamal Murray scored 45 points, his most this season."
+      },
+      {
+       "q": "How many times have Murray and Jokić done it?",
+       "qes": "¿Cuántas veces lo han conseguido Murray y Jokić?",
+       "o": [
+        "Seven",
+        "Two",
+        "Eleven",
+        "Eight"
+       ],
+       "a": 3,
+       "ev": "It was the eighth time that Murray scored 40 or more in a game with a Jokić triple-double."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nuggets' Murray, Jokić make history in wild overtime win over Bulls",
+       "url": "https://www.nba.com/news/nuggets-murray-jokic-make-history-in-win-over-bulls"
+      },
+      {
+       "title": "Starting 5: Nuggets duo makes history, East win streaks continue",
+       "url": "https://www.nba.com/news/starting-5-november-23-2026"
+      }
+     ]
+    }
+   ],
+   "stats": {
+    "asOf": "2026-11-25",
+    "p": {
+     "mara": {
+      "ppg": 10,
+      "rpg": 7.1,
+      "apg": 1.9,
+      "bpg": 1.7
+     },
+     "luka": {
+      "ppg": 37.2
+     }
+    }
+   }
+  }
+ ]
+}
